@@ -28,6 +28,18 @@ OSAP是TRA标准下，专门为某些职业所执行的标准
 
 14.各种想问的问题：https://www.tradesrecognitionaustralia.gov.au/help/offshore-skills-assessment-program-osap-faqs
 
+15.OSAP的起始页，讲解OSAP的标准：https://www.tradesrecognitionaustralia.gov.au/programs/offshore-skills-assessment-program-osap
+
+16.内政部原始FOI文件，记录EOI获邀数量情况：https://www.homeaffairs.gov.au/foi/files/2026/fa-251101010-document-released-part-1.PDF?utm_source=chatgpt.com#page=6
+
+17.TRA评估标准文件：https://www.tradesrecognitionaustralia.gov.au/download/173/tra-assessment-standards-policy/812/tra-assessment-standards-policy/pdf
+
+17.189数据统计网站（私人）
+
+* 查看职业邀请上限和剩余名额：https://visalyst.com.au/ceilings?utm_source=chatgpt.com
+* 查看每年邀请轮次：https://visalyst.com.au/rounds?utm_source=chatgpt.com
+* EOI候选人池，排队人数，不同分段排队情况：https://visalyst.com.au/eoIs?utm_source=chatgpt.com
+* 不同职业签证获批人数统计：https://visalyst.com.au/grants?utm_source=chatgpt.com
 
 # 职业评估
 
@@ -66,3 +78,15 @@ OSAP是TRA标准下，专门为某些职业所执行的标准
 8.发布给学生兼职的网站：
 
 9.招学徒网站：https://www.chisholm.edu.au/industry/group-training-organisations
+
+#### 189申请
+
+1.189申请起始页，官网：https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189?utm_source=chatgpt.com
+
+2.189积分制申请官网：
+
+https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested
+
+3.189申请要求的职业列表：https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list
+
+4.申请遇到的问题：https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/overview
